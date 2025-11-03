@@ -1,0 +1,799 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Home" [ref=e4] [cursor=pointer]:
+        - /url: /?ref_=hm_nv_home
+        - img [ref=e5]
+      - generic "Open navigation drawer" [ref=e14] [cursor=pointer]:
+        - generic [ref=e16]: Menu
+      - search [ref=e18]:
+        - generic "All" [ref=e22] [cursor=pointer]:
+          - generic [ref=e23]: All
+        - generic [ref=e25]:
+          - combobox [ref=e26]:
+            - textbox "Search IMDb" [ref=e27]
+            - listbox
+          - status [ref=e28]: 8 suggestions available
+        - button "Submit search" [ref=e29] [cursor=pointer]
+      - link "Go To IMDb Pro" [ref=e33] [cursor=pointer]:
+        - /url: https://pro.imdb.com/login/ap?u=/login/lwa&imdbPageAction=signUp&rf=cons_nb_hm&ref_=cons_nb_hm
+        - img [ref=e35]
+      - link "Watchlist" [ref=e47] [cursor=pointer]:
+        - /url: /list/watchlist/?ref_=hm_nv_urwls_all
+        - generic [ref=e49]: Watchlist
+      - link "Sign in" [ref=e51] [cursor=pointer]:
+        - /url: /registration/signin/?u=%2F&ref_=hm_nv_generic_lgin
+        - generic [ref=e52]: Sign in
+      - generic "Toggle language selector" [ref=e55] [cursor=pointer]:
+        - generic [ref=e56]: EN
+    - main [ref=e58]:
+      - iframe [ref=e60]:
+        - iframe [ref=f1e2]:
+          - generic [active] [ref=f2e1]:
+            - img [ref=f2e2]
+            - img [ref=f2e3]
+            - img [ref=f2e4]
+            - img [ref=f2e5]
+            - img [ref=f2e6]
+            - img [ref=f2e7]
+            - img [ref=f2e8]
+            - img [ref=f2e9]
+            - img [ref=f2e10]
+            - img [ref=f2e11]
+            - img [ref=f2e12]
+            - img [ref=f2e13]
+            - img [ref=f2e14]
+            - img [ref=f2e15]
+            - img [ref=f2e16]
+            - img [ref=f2e17]
+            - img [ref=f2e18]
+            - img [ref=f2e19]
+            - img [ref=f2e20]
+            - img [ref=f2e21]
+            - img [ref=f2e22]
+            - img [ref=f2e23]
+            - img [ref=f2e24]
+            - img [ref=f2e25]
+            - img [ref=f2e26]
+            - img [ref=f2e27]
+            - img [ref=f2e28]
+            - img [ref=f2e29]
+            - img [ref=f2e30]
+            - img [ref=f2e31]
+            - img [ref=f2e32]
+            - img [ref=f2e33]
+            - img [ref=f2e34]
+            - img [ref=f2e35]
+            - img [ref=f2e36]
+            - img [ref=f2e37]
+            - img [ref=f2e38]
+            - img [ref=f2e39]
+            - img [ref=f2e40]
+            - img [ref=f2e41]
+            - img [ref=f2e42]
+            - img [ref=f2e43]
+            - img [ref=f2e44]
+            - img [ref=f2e45]
+            - img [ref=f2e46]
+            - img [ref=f2e47]
+            - img [ref=f2e48]
+            - img [ref=f2e49]
+            - img [ref=f2e50]
+            - img [ref=f2e51]
+            - img [ref=f2e52]
+      - complementary "Sponsored Content" [ref=e65]:
+        - iframe [ref=e68]:
+          - generic "Sponsored Ad" [ref=f3e3]:
+            - img "Click to learn more about this sponsored product" [ref=f3e4]
+            - link "Click to learn more about this sponsored product" [ref=f3e6] [cursor=pointer]:
+              - /url: https://www.amazon.com.mx/stores/page/E658A21B-A357-409D-8813-21FE51CE5D23?aref=H6DKByfSOs&aaxitk=6b8096357e51bcb595a1129435cd37e9&ingress=2&visitId=0b44168d-3af8-4e74-9f6c-a04aa0e61b8d&ref_=ast_bln
+              - generic [ref=f3e7]: Click to learn more about this sponsored product
+        - button "Get information, provide feedback or report sponsored ad" [ref=e69] [cursor=pointer]: SPONSORED
+      - generic [ref=e72]:
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - figure [ref=e77]:
+              - generic [ref=e78]:
+                - group [ref=e79]:
+                  - generic [ref=e80]:
+                    - img "Dead Man's Wire"
+                  - button "Add to Watchlist" [ref=e81] [cursor=pointer]
+                  - generic "Dead Man's Wire" [ref=e86]
+                - group [ref=e88] [cursor=pointer]:
+                  - img "Gus Van Sant's 'Dead Man's Wire'" [ref=e90]
+                  - generic "Gus Van Sant's 'Dead Man's Wire'" [ref=e91]:
+                    - generic [ref=e98]:
+                      - generic [ref=e99]:
+                        - generic [ref=e100]: Gus Van Sant's 'Dead Man's Wire'
+                        - generic [ref=e101]: 0:54
+                      - generic [ref=e102]: Watch the Trailer
+            - figure [ref=e105]:
+              - generic [ref=e106]:
+                - group [ref=e107]:
+                  - img "Stranger Things" [ref=e109]
+                  - button "Add to Watchlist" [ref=e110] [cursor=pointer]
+                  - generic "Stranger Things" [ref=e115]
+                - group [ref=e117] [cursor=pointer]:
+                  - img "\"Stranger Things\" Returns November 26" [ref=e119]
+                  - generic "\"Stranger Things\" Returns November 26" [ref=e120]:
+                    - generic [ref=e127]:
+                      - generic [ref=e128]:
+                        - generic [ref=e129]: "\"Stranger Things\" Returns November 26"
+                        - generic [ref=e130]: 2:41
+                      - generic [ref=e131]: Watch the Season 5 Trailer
+                      - generic [ref=e132]:
+                        - img "703 people liked this video" [ref=e133]
+                        - text: "703"
+                        - generic [ref=e135]:
+                          - img "There are 411 reactions to this video from other people, primarily Love it and Funny emojis" [ref=e136]
+                          - text: "411"
+            - figure [ref=e207]:
+              - generic [ref=e208]:
+                - group [ref=e209]:
+                  - 'img "\"It: Welcome to Derry\"" [ref=e211]'
+                  - button "Add to Watchlist" [ref=e212] [cursor=pointer]
+                  - 'generic "\"It: Welcome to Derry\"" [ref=e217]'
+                - group [ref=e219] [cursor=pointer]:
+                  - 'img "The \"IT: Welcome to Derry\" Cast Share Childhood Nightmares" [ref=e221]'
+                  - 'generic "The \"IT: Welcome to Derry\" Cast Share Childhood Nightmares" [ref=e222]':
+                    - generic [ref=e229]:
+                      - generic [ref=e230]:
+                        - generic [ref=e231]: "The \"IT: Welcome to Derry\" Cast Share Childhood Nightmares"
+                        - generic [ref=e232]: 8:04
+                      - generic [ref=e233]: Watch the Interview
+                      - generic [ref=e234]:
+                        - img "226 people liked this video" [ref=e235]
+                        - text: "226"
+                        - generic [ref=e237]:
+                          - img "There are 159 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e238]
+                          - text: "159"
+            - figure [ref=e312]:
+              - generic [ref=e313]:
+                - group [ref=e314]:
+                  - img "Scream 7" [ref=e316]
+                  - button "Add to Watchlist" [ref=e317] [cursor=pointer]
+                  - generic "Scream 7" [ref=e322]
+                - group [ref=e324] [cursor=pointer]:
+                  - img "'Scream 7'" [ref=e326]
+                  - generic "'Scream 7'" [ref=e327]:
+                    - generic [ref=e334]:
+                      - generic [ref=e335]:
+                        - generic [ref=e336]: "'Scream 7'"
+                        - generic [ref=e337]: 2:24
+                      - generic [ref=e338]: Watch the Trailer
+                      - generic [ref=e339]:
+                        - img "441 people liked this video" [ref=e340]
+                        - text: "441"
+                        - generic [ref=e342]:
+                          - img "There are 244 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e343]
+                          - text: "244"
+            - figure [ref=e417]:
+              - generic [ref=e418]:
+                - group [ref=e419]:
+                  - img "Ariana Grande Through the Years" [ref=e421]
+                  - button "Add to Watchlist" [ref=e422] [cursor=pointer]
+                  - generic "Ariana Grande Through the Years" [ref=e427]
+                - group [ref=e429] [cursor=pointer]:
+                  - img "Ariana Grande Through the Years" [ref=e431]
+                  - generic "Ariana Grande Through the Years" [ref=e432]:
+                    - generic [ref=e439]:
+                      - generic [ref=e440]:
+                        - generic [ref=e441]: Ariana Grande Through the Years
+                        - generic [ref=e442]: 1:14
+                      - generic [ref=e443]: See the 'Wicked' Star's On-Screen Highlights
+                      - generic [ref=e444]:
+                        - img "12 people liked this video" [ref=e445]
+                        - text: "12"
+                        - generic [ref=e447]:
+                          - img "There are 5 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e448]
+                          - text: "5"
+            - figure [ref=e522]:
+              - generic [ref=e523]:
+                - group [ref=e524]:
+                  - img "Sentimental Value" [ref=e526]
+                  - button "Add to Watchlist" [ref=e527] [cursor=pointer]
+                  - generic "Sentimental Value" [ref=e532]
+                - group [ref=e534] [cursor=pointer]:
+                  - img "There's Major Awards Buzz for 'Sentimental Value'" [ref=e536]
+                  - generic "There's Major Awards Buzz for 'Sentimental Value'" [ref=e537]:
+                    - generic [ref=e544]:
+                      - generic [ref=e545]:
+                        - generic [ref=e546]: There's Major Awards Buzz for 'Sentimental Value'
+                        - generic [ref=e547]: 1:35
+                      - generic [ref=e548]: Watch the Trailer
+                      - generic [ref=e549]:
+                        - img "62 people liked this video" [ref=e550]
+                        - text: "62"
+                        - generic [ref=e552]:
+                          - img "There are 17 reactions to this video from other people, primarily Love it and Excited emojis" [ref=e553]
+                          - text: "17"
+            - figure [ref=e625]:
+              - generic [ref=e626]:
+                - group [ref=e627]:
+                  - generic [ref=e628]:
+                    - img "Books Up! Can 'The Housemaid' Cast Guess These Killer Titles?"
+                  - button "Add to Watchlist" [ref=e629] [cursor=pointer]
+                  - generic "Books Up! Can 'The Housemaid' Cast Guess These Killer Titles?" [ref=e634]
+                - group [ref=e636] [cursor=pointer]:
+                  - generic [ref=e637]:
+                    - img "Can 'The Housemaid' Cast Guess These Killer Titles?"
+                  - generic "Can 'The Housemaid' Cast Guess These Killer Titles?" [ref=e638]:
+                    - generic [ref=e645]:
+                      - generic [ref=e646]:
+                        - generic [ref=e647]: Can 'The Housemaid' Cast Guess These Killer Titles?
+                        - generic [ref=e648]: 5:39
+                      - generic [ref=e649]: We Quiz Sydney Sweeney and Amanda Seyfried
+                      - generic [ref=e650]:
+                        - img "40 people liked this video" [ref=e651]
+                        - text: "40"
+                        - generic [ref=e653]:
+                          - img "There are 21 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e654]
+                          - text: "21"
+            - figure [ref=e728]:
+              - generic [ref=e729]:
+                - group [ref=e730]:
+                  - generic [ref=e731]:
+                    - 'img "Springsteen: Deliver Me from Nowhere"'
+                  - button "Add to Watchlist" [ref=e732] [cursor=pointer]
+                  - 'generic "Springsteen: Deliver Me from Nowhere" [ref=e737]'
+                - group [ref=e739] [cursor=pointer]:
+                  - generic [ref=e740]:
+                    - img "When Jeremy Allen White Got a Call From the Boss"
+                  - generic "When Jeremy Allen White Got a Call From the Boss" [ref=e741]:
+                    - generic [ref=e748]:
+                      - generic [ref=e749]:
+                        - generic [ref=e750]: When Jeremy Allen White Got a Call From the Boss
+                        - generic [ref=e751]: 5:54
+                      - generic [ref=e752]: Watch the Interview
+                      - generic [ref=e753]:
+                        - img "139 people liked this video" [ref=e754]
+                        - text: "139"
+                        - generic [ref=e756]:
+                          - img "There are 34 reactions to this video from other people, primarily Love it and Funny emojis" [ref=e757]
+                          - text: "34"
+            - figure [ref=e828]:
+              - generic [ref=e829]:
+                - group [ref=e830]:
+                  - generic [ref=e831]:
+                    - img "'KPop Demon Hunters' Vocal Cast Plays How Well Do You Know Girl Groups?"
+                  - button "Add to Watchlist" [ref=e832] [cursor=pointer]
+                  - generic "'KPop Demon Hunters' Vocal Cast Plays How Well Do You Know Girl Groups?" [ref=e837]
+                - group [ref=e839] [cursor=pointer]:
+                  - generic [ref=e840]:
+                    - img "The 'KPop Demon Hunters' Vocal Cast Get Quizzed"
+                  - generic "The 'KPop Demon Hunters' Vocal Cast Get Quizzed" [ref=e841]:
+                    - generic [ref=e848]:
+                      - generic [ref=e849]:
+                        - generic [ref=e850]: The 'KPop Demon Hunters' Vocal Cast Get Quizzed
+                        - generic [ref=e851]: 10:04
+                      - generic [ref=e852]: How Well Do They Know Girl Groups?
+                      - generic [ref=e853]:
+                        - img "136 people liked this video" [ref=e854]
+                        - text: "136"
+                        - generic [ref=e856]:
+                          - img "There are 75 reactions to this video from other people, primarily Love it and Excited emojis" [ref=e857]
+                          - text: "75"
+            - figure [ref=e929]:
+              - generic [ref=e930]:
+                - group [ref=e931]:
+                  - generic [ref=e932]:
+                    - img "Pluribus"
+                  - button "Add to Watchlist" [ref=e933] [cursor=pointer]
+                  - generic "Pluribus" [ref=e938]
+                - group [ref=e940] [cursor=pointer]:
+                  - generic [ref=e941]:
+                    - img "Watch the \"Pluribus\" Trailer, Carol"
+                  - generic "Watch the \"Pluribus\" Trailer, Carol" [ref=e942]:
+                    - generic [ref=e949]:
+                      - generic [ref=e950]:
+                        - generic [ref=e951]: Watch the "Pluribus" Trailer, Carol
+                        - generic [ref=e952]: 2:03
+                      - generic [ref=e953]: From the Creator of "Breaking Bad"
+                      - generic [ref=e954]:
+                        - img "459 people liked this video" [ref=e955]
+                        - text: "459"
+                        - generic [ref=e957]:
+                          - img "There are 241 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e958]
+                          - text: "241"
+            - figure [ref=e1032]:
+              - generic [ref=e1033]:
+                - group [ref=e1034]:
+                  - generic [ref=e1035]:
+                    - img "Zootopia 2"
+                  - button "Add to Watchlist" [ref=e1036] [cursor=pointer]
+                  - generic "Zootopia 2" [ref=e1041]
+                - group [ref=e1043] [cursor=pointer]:
+                  - generic [ref=e1044]:
+                    - img "'Zootopia 2'"
+                  - generic "'Zootopia 2'" [ref=e1045]:
+                    - generic [ref=e1052]:
+                      - generic [ref=e1053]:
+                        - generic [ref=e1054]: "'Zootopia 2'"
+                        - generic [ref=e1055]: 2:15
+                      - generic [ref=e1056]: Watch the Trailer
+                      - generic [ref=e1057]:
+                        - img "133 people liked this video" [ref=e1058]
+                        - text: "133"
+                        - generic [ref=e1060]:
+                          - img "There are 117 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e1061]
+                          - text: "117"
+            - figure [ref=e1135]:
+              - generic [ref=e1136]:
+                - group [ref=e1137]:
+                  - generic [ref=e1138]:
+                    - img "Crime 101"
+                  - button "Add to Watchlist" [ref=e1139] [cursor=pointer]
+                  - generic "Crime 101" [ref=e1144]
+                - group [ref=e1146] [cursor=pointer]:
+                  - generic [ref=e1147]:
+                    - img "Chris Hemsworth and Halle Berry Star in 'Crime 101'"
+                  - generic "Chris Hemsworth and Halle Berry Star in 'Crime 101'" [ref=e1148]:
+                    - generic [ref=e1155]:
+                      - generic [ref=e1156]:
+                        - generic [ref=e1157]: Chris Hemsworth and Halle Berry Star in 'Crime 101'
+                        - generic [ref=e1158]: 3:06
+                      - generic [ref=e1159]: Watch the Trailer
+                      - generic [ref=e1160]:
+                        - img "810 people liked this video" [ref=e1161]
+                        - text: "810"
+                        - generic [ref=e1163]:
+                          - img "There are 249 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e1164]
+                          - text: "249"
+            - figure [ref=e1238]:
+              - generic [ref=e1239]:
+                - group [ref=e1240]:
+                  - generic [ref=e1241]:
+                    - img "Dead Man's Wire"
+                  - button "Add to Watchlist" [ref=e1242] [cursor=pointer]
+                  - generic "Dead Man's Wire" [ref=e1247]
+                - group [ref=e1249] [cursor=pointer]:
+                  - generic [ref=e1250]:
+                    - img "Gus Van Sant's 'Dead Man's Wire'"
+                  - generic "Gus Van Sant's 'Dead Man's Wire'" [ref=e1251]:
+                    - generic [ref=e1258]:
+                      - generic [ref=e1259]:
+                        - generic [ref=e1260]: Gus Van Sant's 'Dead Man's Wire'
+                        - generic [ref=e1261]: 0:54
+                      - generic [ref=e1262]: Watch the Trailer
+                      - generic [ref=e1263]:
+                        - img "74 people liked this video" [ref=e1264]
+                        - text: "74"
+                        - generic [ref=e1266]:
+                          - img "There are 29 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e1267]
+                          - text: "29"
+            - figure [ref=e1341]:
+              - generic [ref=e1342]:
+                - group [ref=e1343]:
+                  - img "Stranger Things" [ref=e1345]
+                  - button "Add to Watchlist" [ref=e1346] [cursor=pointer]
+                  - generic "Stranger Things" [ref=e1351]
+                - group [ref=e1353] [cursor=pointer]:
+                  - img "\"Stranger Things\" Returns November 26" [ref=e1355]
+                  - generic "\"Stranger Things\" Returns November 26" [ref=e1356]:
+                    - generic [ref=e1363]:
+                      - generic [ref=e1364]:
+                        - generic [ref=e1365]: "\"Stranger Things\" Returns November 26"
+                        - generic [ref=e1366]: 2:41
+                      - generic [ref=e1367]: Watch the Season 5 Trailer
+          - button "Previous slide" [ref=e1369] [cursor=pointer]
+          - button "Next slide" [ref=e1371] [cursor=pointer]
+        - generic [ref=e1373]:
+          - generic [ref=e1374]:
+            - generic [ref=e1376]: Up next
+            - generic [ref=e1379]:
+              - generic [ref=e1380]:
+                - img "Ariana Grande Through the Years" [ref=e1383]
+                - link "1:14 Ariana Grande Through the Years See the 'Wicked' Star's On-Screen Highlights 12 people liked this videoThere are 5 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e1384] [cursor=pointer]:
+                  - /url: /video/vi4167813145/?listId=ls053181649&ref_=hm_hp_vi_4
+                  - generic [ref=e1388]: 1:14
+                  - generic [ref=e1390]: Ariana Grande Through the Years
+                  - generic [ref=e1392]: See the 'Wicked' Star's On-Screen Highlights
+                  - generic [ref=e1393]:
+                    - img "12 people liked this video" [ref=e1394]
+                    - text: "12"
+                    - generic [ref=e1396]:
+                      - img "There are 5 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e1397]
+                      - text: "5"
+              - generic [ref=e1470]:
+                - img "Sentimental Value" [ref=e1473]
+                - link "1:35 There's Major Awards Buzz for 'Sentimental Value' Watch the Trailer 62 people liked this videoThere are 17 reactions to this video from other people, primarily Love it and Excited emojis" [ref=e1474] [cursor=pointer]:
+                  - /url: /video/vi2406271001/?listId=ls053181649&ref_=hm_hp_vi_5
+                  - generic [ref=e1478]: 1:35
+                  - generic [ref=e1480]: There's Major Awards Buzz for 'Sentimental Value'
+                  - generic [ref=e1482]: Watch the Trailer
+                  - generic [ref=e1483]:
+                    - img "62 people liked this video" [ref=e1484]
+                    - text: "62"
+                    - generic [ref=e1486]:
+                      - img "There are 17 reactions to this video from other people, primarily Love it and Excited emojis" [ref=e1487]
+                      - text: "17"
+              - generic [ref=e1558]:
+                - img "Books Up! Can 'The Housemaid' Cast Guess These Killer Titles?" [ref=e1561]
+                - link "5:39 Can 'The Housemaid' Cast Guess These Killer Titles? We Quiz Sydney Sweeney and Amanda Seyfried 40 people liked this videoThere are 21 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e1562] [cursor=pointer]:
+                  - /url: /video/vi3714828313/?listId=ls053181649&ref_=hm_hp_vi_6
+                  - generic [ref=e1566]: 5:39
+                  - generic [ref=e1568]: Can 'The Housemaid' Cast Guess These Killer Titles?
+                  - generic [ref=e1570]: We Quiz Sydney Sweeney and Amanda Seyfried
+                  - generic [ref=e1571]:
+                    - img "40 people liked this video" [ref=e1572]
+                    - text: "40"
+                    - generic [ref=e1574]:
+                      - img "There are 21 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e1575]
+                      - text: "21"
+              - generic [ref=e1648]:
+                - 'img "Springsteen: Deliver Me from Nowhere" [ref=e1651]'
+                - link "5:54 When Jeremy Allen White Got a Call From the Boss Watch the Interview 139 people liked this videoThere are 34 reactions to this video from other people, primarily Love it and Funny emojis" [ref=e1652] [cursor=pointer]:
+                  - /url: /video/vi4251306009/?listId=ls053181649&ref_=hm_hp_vi_7
+                  - generic [ref=e1656]: 5:54
+                  - generic [ref=e1658]: When Jeremy Allen White Got a Call From the Boss
+                  - generic [ref=e1660]: Watch the Interview
+                  - generic [ref=e1661]:
+                    - img "139 people liked this video" [ref=e1662]
+                    - text: "139"
+                    - generic [ref=e1664]:
+                      - img "There are 34 reactions to this video from other people, primarily Love it and Funny emojis" [ref=e1665]
+                      - text: "34"
+              - generic [ref=e1735]:
+                - img "'KPop Demon Hunters' Vocal Cast Plays How Well Do You Know Girl Groups?" [ref=e1738]
+                - link "10:04 The 'KPop Demon Hunters' Vocal Cast Get Quizzed How Well Do They Know Girl Groups? 136 people liked this videoThere are 75 reactions to this video from other people, primarily Love it and Excited emojis" [ref=e1739] [cursor=pointer]:
+                  - /url: /video/vi426821657/?listId=ls053181649&ref_=hm_hp_vi_8
+                  - generic [ref=e1743]: 10:04
+                  - generic [ref=e1745]: The 'KPop Demon Hunters' Vocal Cast Get Quizzed
+                  - generic [ref=e1747]: How Well Do They Know Girl Groups?
+                  - generic [ref=e1748]:
+                    - img "136 people liked this video" [ref=e1749]
+                    - text: "136"
+                    - generic [ref=e1751]:
+                      - img "There are 75 reactions to this video from other people, primarily Love it and Excited emojis" [ref=e1752]
+                      - text: "75"
+              - generic [ref=e1823]:
+                - img "Pluribus" [ref=e1826]
+                - link "2:03 Watch the \"Pluribus\" Trailer, Carol From the Creator of \"Breaking Bad\" 459 people liked this videoThere are 241 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e1827] [cursor=pointer]:
+                  - /url: /video/vi4200908825/?listId=ls053181649&ref_=hm_hp_vi_9
+                  - generic [ref=e1831]: 2:03
+                  - generic [ref=e1833]: Watch the "Pluribus" Trailer, Carol
+                  - generic [ref=e1835]: From the Creator of "Breaking Bad"
+                  - generic [ref=e1836]:
+                    - img "459 people liked this video" [ref=e1837]
+                    - text: "459"
+                    - generic [ref=e1839]:
+                      - img "There are 241 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e1840]
+                      - text: "241"
+          - link "Browse trailers" [ref=e1914] [cursor=pointer]:
+            - /url: /trailers/?ref_=hm_hp_sm
+            - text: Browse trailers
+      - generic [ref=e1916]:
+        - generic [ref=e1917]:
+          - heading "Featured today" [level=3] [ref=e1920]
+          - group [ref=e1922]:
+            - generic [ref=e1923]:
+              - group [ref=e1924]:
+                - group [ref=e1925]:
+                  - img "Production art" [ref=e1927]
+                  - link "List" [ref=e1928] [cursor=pointer]:
+                    - /url: /imdbpicks/staff-picks/?ref_=hm_edcft_ft_staffpicks_em00081_1_i
+                    - generic [ref=e1933]: List
+                - generic [ref=e1935]:
+                  - 'link "Staff Picks: What to Watch in November" [ref=e1936] [cursor=pointer]':
+                    - /url: /imdbpicks/staff-picks/?ref_=hm_edcft_ft_staffpicks_em00081_1_t
+                    - generic [ref=e1937]: "Staff Picks: What to Watch in November"
+                  - link "See our picks" [ref=e1939] [cursor=pointer]:
+                    - /url: /imdbpicks/staff-picks/?ref_=hm_edcft_c_ft_staffpicks_em00081_1_cta
+              - group [ref=e1940]:
+                - group [ref=e1941]:
+                  - img "Production art" [ref=e1943]
+                  - link "Photos" [ref=e1944] [cursor=pointer]:
+                    - /url: /imdbpicks/trending-stars/rg3677002496/mediaviewer/rm1575070722/?ref_=hm_edcft_pks_g_ts_112025_2_i
+                    - generic [ref=e1949]: Photos
+                - generic [ref=e1951]:
+                  - link "These Stars Are on the Rise" [ref=e1952] [cursor=pointer]:
+                    - /url: /imdbpicks/trending-stars/rg3677002496/mediaviewer/rm1575070722/?ref_=hm_edcft_pks_g_ts_112025_2_t
+                    - generic [ref=e1953]: These Stars Are on the Rise
+                  - link "See the gallery" [ref=e1955] [cursor=pointer]:
+                    - /url: /imdbpicks/trending-stars/rg3677002496/mediaviewer/rm1575070722/?ref_=hm_edcft_c_pks_g_ts_112025_2_cta
+              - group [ref=e1956]:
+                - group [ref=e1957]:
+                  - generic [ref=e1958]:
+                    - img "Production art"
+                  - link "List" [ref=e1959] [cursor=pointer]:
+                    - /url: /list/ls528329180/?ref_=hm_edcft_cseghw_ls_horror_3_i
+                    - generic [ref=e1964]: List
+                - generic [ref=e1966]:
+                  - link "The Best New and Upcoming Horror" [ref=e1967] [cursor=pointer]:
+                    - /url: /list/ls528329180/?ref_=hm_edcft_cseghw_ls_horror_3_t
+                    - generic [ref=e1968]: The Best New and Upcoming Horror
+                  - link "See the list" [ref=e1970] [cursor=pointer]:
+                    - /url: /list/ls528329180/?ref_=hm_edcft_c_cseghw_ls_horror_3_cta
+              - group [ref=e1971]:
+                - group [ref=e1972]:
+                  - generic [ref=e1973]:
+                    - img "Poster"
+                  - link "List" [ref=e1974] [cursor=pointer]:
+                    - /url: /whats-on-tv/renew-cancel/ls063853872/mediaviewer/rm2104605442?ref_=hm_edcft_ft_ls_rc_4_i
+                    - generic [ref=e1979]: List
+                - generic [ref=e1981]:
+                  - 'link "TV Tracker: Renewed and Canceled Shows" [ref=e1982] [cursor=pointer]':
+                    - /url: /whats-on-tv/renew-cancel/ls063853872/mediaviewer/rm2104605442?ref_=hm_edcft_ft_ls_rc_4_t
+                    - generic [ref=e1983]: "TV Tracker: Renewed and Canceled Shows"
+                  - link "Check the status" [ref=e1985] [cursor=pointer]:
+                    - /url: /whats-on-tv/renew-cancel/ls063853872/mediaviewer/rm2104605442?ref_=hm_edcft_c_ft_ls_rc_4_cta
+              - group [ref=e1986]:
+                - group [ref=e1987]:
+                  - generic [ref=e1988]:
+                    - img "Production art"
+                  - link "List" [ref=e1989] [cursor=pointer]:
+                    - /url: /event/ev0000298/2025/1/?ref_=hm_edcft_csegawds_gotham_nom25_5_i
+                    - generic [ref=e1994]: List
+                - generic [ref=e1996]:
+                  - link "The 2025 Gotham Film Awards Nominees" [ref=e1997] [cursor=pointer]:
+                    - /url: /event/ev0000298/2025/1/?ref_=hm_edcft_csegawds_gotham_nom25_5_t
+                    - generic [ref=e1998]: The 2025 Gotham Film Awards Nominees
+                  - link "See the nominees" [ref=e2000] [cursor=pointer]:
+                    - /url: /event/ev0000298/2025/1/?ref_=hm_edcft_c_csegawds_gotham_nom25_5_cta
+              - group [ref=e2001]:
+                - group [ref=e2002]:
+                  - generic [ref=e2003]:
+                    - img "Production art"
+                  - link "Photos" [ref=e2004] [cursor=pointer]:
+                    - /url: /gallery/rg1641716480/mediaviewer/rm492088834/?ref_=hm_edcft_ft_g_pwl_6_i
+                    - generic [ref=e2009]: Photos
+                - generic [ref=e2011]:
+                  - link "'Frankenstein' Stars + More Photos We Love" [ref=e2012] [cursor=pointer]:
+                    - /url: /gallery/rg1641716480/mediaviewer/rm492088834/?ref_=hm_edcft_ft_g_pwl_6_t
+                    - generic [ref=e2013]: "'Frankenstein' Stars + More Photos We Love"
+                  - link "See the gallery" [ref=e2015] [cursor=pointer]:
+                    - /url: /gallery/rg1641716480/mediaviewer/rm492088834/?ref_=hm_edcft_c_ft_g_pwl_6_cta
+              - group [ref=e2016]:
+                - group [ref=e2017]:
+                  - generic [ref=e2018]:
+                    - img "Production art"
+                  - link "List" [ref=e2019] [cursor=pointer]:
+                    - /url: /list/ls521170945/?ref_=hm_edcft_ft_ls_tr_7_i
+                    - generic [ref=e2024]: List
+                - generic [ref=e2026]:
+                  - link "Theatrical Releases You Can Stream or Rent" [ref=e2027] [cursor=pointer]:
+                    - /url: /list/ls521170945/?ref_=hm_edcft_ft_ls_tr_7_t
+                    - generic [ref=e2028]: Theatrical Releases You Can Stream or Rent
+                  - link "See the list" [ref=e2030] [cursor=pointer]:
+                    - /url: /list/ls521170945/?ref_=hm_edcft_c_ft_ls_tr_7_cta
+        - complementary "Sponsored Content" [ref=e2034]:
+          - iframe [ref=e2037]:
+            - generic "Sponsored Ad" [ref=f4e3]:
+              - img "Click to learn more about this sponsored product" [ref=f4e4]
+              - link "Click to learn more about this sponsored product" [ref=f4e6] [cursor=pointer]:
+                - /url: https://www.amazon.com.mx/gp/video/ssoredirect/?aref=7vuBgsqMRo&aaxitk=1f7cfabbef0787910925db574def0574&pvp=%2Fdetail%2Famzn1.dv.gti.5ec9f87d-2617-4599-987a-11a9771c8542%2F%3Fref_%3Ddvm_crs_hou_mx_s_oth_l_ft_cmcn_tp
+                - generic [ref=f4e7]: Click to learn more about this sponsored product
+          - button "Get information, provide feedback or report sponsored ad" [ref=e2038] [cursor=pointer]: SPONSORED
+      - link "Most popular celebrities" [ref=e2042] [cursor=pointer]:
+        - /url: /chart/starmeter/?ref_=hm_mpc_sm
+        - heading "Most popular celebrities" [level=3] [ref=e2043]: Most popular celebrities
+      - generic [ref=e2051]:
+        - heading "What to watch" [level=3] [ref=e2053]
+        - link "Get more recommendations" [ref=e2055] [cursor=pointer]:
+          - /url: /what-to-watch/?ref_=hm_watch_btn
+          - generic [ref=e2056]: Get more recommendations
+      - generic [ref=e2060]:
+        - heading "Exclusive videos" [level=3] [ref=e2063]
+        - generic [ref=e2064]:
+          - generic [ref=e2065]:
+            - heading "IMDb Originals" [level=3] [ref=e2067]
+            - generic [ref=e2068]: Celebrity interviews, trending entertainment stories, and expert analysis
+          - group [ref=e2069]:
+            - generic [ref=e2070]:
+              - group [ref=e2071]:
+                - group [ref=e2072]:
+                  - generic [ref=e2073]:
+                    - img "'Jurassic World Rebirth' Stars Talk Unreal Locations and 'Pinch Me' Moments"
+                  - link "4:50" [ref=e2074] [cursor=pointer]:
+                    - /url: /video/vi4108830745/?listId=ls025720609&ref_=hm_edcio_og_jkt_jurass_1_i
+                    - generic [ref=e2079]: 4:50
+                - generic [ref=e2081]:
+                  - link "What It's Like to Be Part of the Jurassic Park Franchise" [ref=e2082] [cursor=pointer]:
+                    - /url: /video/vi4108830745/?listId=ls025720609&ref_=hm_edcio_og_jkt_jurass_1_t
+                    - generic [ref=e2083]: What It's Like to Be Part of the Jurassic Park Franchise
+                  - link "Watch the interview" [ref=e2085] [cursor=pointer]:
+                    - /url: /list/ls025720609/videoplayer/vi4108830745?ref_=hm_edcio_c_og_jkt_jurass_1_cta
+                - generic [ref=e2087]:
+                  - img "192 people liked this video" [ref=e2088]
+                  - text: "192"
+                  - generic [ref=e2090]:
+                    - img "There are 79 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e2091]
+                    - text: "79"
+              - group [ref=e2164]:
+                - group [ref=e2165]:
+                  - generic [ref=e2166]:
+                    - img "Editorial Image"
+                  - link "5:54" [ref=e2167] [cursor=pointer]:
+                    - /url: /video/vi4251306009/?listId=ls025720609&ref_=hm_edcio_vd_bruce_2_i
+                    - generic [ref=e2172]: 5:54
+                - generic [ref=e2174]:
+                  - link "When Jeremy Allen White Got a Call From the Boss" [ref=e2175] [cursor=pointer]:
+                    - /url: /video/vi4251306009/?listId=ls025720609&ref_=hm_edcio_vd_bruce_2_t
+                    - generic [ref=e2176]: When Jeremy Allen White Got a Call From the Boss
+                  - link "Watch the interview" [ref=e2178] [cursor=pointer]:
+                    - /url: /list/ls025720609/videoplayer/vi4251306009?ref_=hm_edcio_c_vd_bruce_2_cta
+                - generic [ref=e2180]:
+                  - img "139 people liked this video" [ref=e2181]
+                  - text: "139"
+                  - generic [ref=e2183]:
+                    - img "There are 34 reactions to this video from other people, primarily Love it and Funny emojis" [ref=e2184]
+                    - text: "34"
+              - group [ref=e2254]:
+                - group [ref=e2255]:
+                  - generic [ref=e2256]:
+                    - img "'Sinners' Stars Share How Ryan Coogler and Music Conjured On-Screen Horror"
+                  - link "3:23" [ref=e2257] [cursor=pointer]:
+                    - /url: /video/vi3041904921/?listId=ls522968107&ref_=hm_edcio_og_sinners_3_i
+                    - generic [ref=e2262]: 3:23
+                - generic [ref=e2264]:
+                  - link "How Ryan Coogler Conjured Magic With Music in 'Sinners'" [ref=e2265] [cursor=pointer]:
+                    - /url: /video/vi3041904921/?listId=ls522968107&ref_=hm_edcio_og_sinners_3_t
+                    - generic [ref=e2266]: How Ryan Coogler Conjured Magic With Music in 'Sinners'
+                  - link "Watch the interview" [ref=e2268] [cursor=pointer]:
+                    - /url: /list/ls522968107/videoplayer/vi3041904921?ref_=hm_edcio_c_og_sinners_3_cta
+                - generic [ref=e2270]:
+                  - img "539 people liked this video" [ref=e2271]
+                  - text: "539"
+                  - generic [ref=e2273]:
+                    - img "There are 180 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e2274]
+                    - text: "180"
+              - group [ref=e2347]:
+                - group [ref=e2348]:
+                  - generic [ref=e2349]:
+                    - img "Editorial Image"
+                  - link "4:20" [ref=e2350] [cursor=pointer]:
+                    - /url: /video/vi610584601/?listId=ls025720609&ref_=hm_edcio_vd_ots_frank2_4_i
+                    - generic [ref=e2355]: 4:20
+                - generic [ref=e2357]:
+                  - link "Inside Guillermo del Toro's 'Frankenstein'" [ref=e2358] [cursor=pointer]:
+                    - /url: /video/vi610584601/?listId=ls025720609&ref_=hm_edcio_vd_ots_frank2_4_t
+                    - generic [ref=e2359]: Inside Guillermo del Toro's 'Frankenstein'
+                  - link "Watch the interview" [ref=e2361] [cursor=pointer]:
+                    - /url: /list/ls025720609/videoplayer/vi610584601?ref_=hm_edcio_c_vd_ots_frank2_4_cta
+                - generic [ref=e2363]:
+                  - img "84 people liked this video" [ref=e2364]
+                  - text: "84"
+                  - generic [ref=e2366]:
+                    - img "There are 40 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e2367]
+                    - text: "40"
+              - group [ref=e2440]:
+                - group [ref=e2441]:
+                  - generic [ref=e2442]:
+                    - img "Mckenna Grace Returns for Her Second Best Interview Ever"
+                  - link "7:49" [ref=e2443] [cursor=pointer]:
+                    - /url: /video/vi4217620505/?listId=ls025720609&ref_=hm_edcio_org_bie_mckenna2_5_i
+                    - generic [ref=e2448]: 7:49
+                - generic [ref=e2450]:
+                  - link "Mckenna Grace's Second \"Best Interview Ever\"" [ref=e2451] [cursor=pointer]:
+                    - /url: /video/vi4217620505/?listId=ls025720609&ref_=hm_edcio_org_bie_mckenna2_5_t
+                    - generic [ref=e2452]: Mckenna Grace's Second "Best Interview Ever"
+                  - link "Watch the interview" [ref=e2454] [cursor=pointer]:
+                    - /url: /list/ls025720609/videoplayer/vi4217620505?ref_=hm_edcio_c_org_bie_mckenna2_5_cta
+                - generic [ref=e2456]:
+                  - img "351 people liked this video" [ref=e2457]
+                  - text: "351"
+                  - generic [ref=e2459]:
+                    - img "There are 145 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e2460]
+                    - text: "145"
+              - group [ref=e2533]:
+                - group [ref=e2534]:
+                  - generic [ref=e2535]:
+                    - img "Andrew Garfield, Ayo Edebiri on Morally Complex Characters in 'After the Hunt'"
+                  - link "5:31" [ref=e2536] [cursor=pointer]:
+                    - /url: /video/vi2323105817/?listId=ls025720609&ref_=hm_edcio_vd_ots_ath_6_i
+                    - generic [ref=e2541]: 5:31
+                - generic [ref=e2543]:
+                  - link "'After the Hunt' Isn't Supposed to Make You Feel Comfortable" [ref=e2544] [cursor=pointer]:
+                    - /url: /video/vi2323105817/?listId=ls025720609&ref_=hm_edcio_vd_ots_ath_6_t
+                    - generic [ref=e2545]: "'After the Hunt' Isn't Supposed to Make You Feel Comfortable"
+                  - link "Watch the Interview" [ref=e2547] [cursor=pointer]:
+                    - /url: /list/ls025720609/videoplayer/vi2323105817?ref_=hm_edcio_c_vd_ots_ath_6_cta
+                - generic [ref=e2549]:
+                  - img "208 people liked this video" [ref=e2550]
+                  - text: "208"
+                  - generic [ref=e2552]:
+                    - img "There are 88 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e2553]
+                    - text: "88"
+              - group [ref=e2626]:
+                - group [ref=e2627]:
+                  - generic [ref=e2628]:
+                    - img "Editorial Image"
+                  - link "8:04" [ref=e2629] [cursor=pointer]:
+                    - /url: /video/vi107464729/?listId=ls025720609&ref_=hm_edcio_vd__ots_itwtd_7_i
+                    - generic [ref=e2634]: 8:04
+                - generic [ref=e2636]:
+                  - 'link "The \"IT: Welcome to Derry\" Cast''s Childhood Nightmares" [ref=e2637] [cursor=pointer]':
+                    - /url: /video/vi107464729/?listId=ls025720609&ref_=hm_edcio_vd__ots_itwtd_7_t
+                    - generic [ref=e2638]: "The \"IT: Welcome to Derry\" Cast's Childhood Nightmares"
+                  - link "Watch the interview" [ref=e2640] [cursor=pointer]:
+                    - /url: /list/ls025720609/videoplayer/vi107464729?ref_=hm_edcio_c_vd__ots_itwtd_7_cta
+                - generic [ref=e2642]:
+                  - img "226 people liked this video" [ref=e2643]
+                  - text: "226"
+                  - generic [ref=e2645]:
+                    - img "There are 159 reactions to this video from other people, primarily Love it and Appreciate emojis" [ref=e2646]
+                    - text: "159"
+      - generic [ref=e2723]:
+        - heading "Explore what’s streaming" [level=3] [ref=e2725]
+        - link "Set your preferred services" [ref=e2727] [cursor=pointer]:
+          - /url: /preferences/preferredservices/?ref_=hm_stp_btn
+          - generic [ref=e2729]: Set your preferred services
+      - heading "Explore movies & TV shows" [level=3] [ref=e2735]
+      - heading "More to explore" [level=3] [ref=e2741]
+    - generic [ref=e2746]:
+      - heading "Recently viewed" [level=3] [ref=e2749]
+      - generic [ref=e2751]: You have no recently viewed pages
+    - contentinfo [ref=e2752]:
+      - link "Sign in for more access" [ref=e2754] [cursor=pointer]:
+        - /url: /registration/signin/?u=%2F&ref_=hm_ftr_reg
+        - generic [ref=e2755]: Sign in for more access
+      - generic [ref=e2756]:
+        - generic [ref=e2757]:
+          - generic [ref=e2758]:
+            - generic [ref=e2759]: Follow IMDb on social
+            - link "TikTok" [ref=e2760] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@imdb
+            - link "Instagram" [ref=e2762] [cursor=pointer]:
+              - /url: https://instagram.com/imdb
+            - link "Twitter" [ref=e2765] [cursor=pointer]:
+              - /url: https://twitter.com/imdb
+            - link "YouTube" [ref=e2767] [cursor=pointer]:
+              - /url: https://youtube.com/imdb/
+            - link "Facebook" [ref=e2769] [cursor=pointer]:
+              - /url: https://facebook.com/imdb
+          - generic [ref=e2771]:
+            - generic [ref=e2772]:
+              - generic [ref=e2773]: Get the IMDb App
+              - generic [ref=e2774]: For Android and iOS
+            - group [ref=e2776]:
+              - generic [ref=e2777]:
+                - img "Get the IMDb App"
+              - link "For Android and iOS" [ref=e2778] [cursor=pointer]:
+                - /url: https://slyb.app.link/Aa96cLcBeAb
+        - generic [ref=e2780]:
+          - link "Help" [ref=e2781] [cursor=pointer]:
+            - /url: https://help.imdb.com/imdb
+            - text: Help
+          - link "Site Index" [ref=e2783] [cursor=pointer]:
+            - /url: https://help.imdb.com/article/imdb/general-information/imdb-site-index/GNCX7BHNSPBTFALQ#so
+            - text: Site Index
+          - link "IMDbPro" [ref=e2785] [cursor=pointer]:
+            - /url: https://pro.imdb.com?ref_=cons_tf_pro&rf=cons_tf_pro
+            - text: IMDbPro
+          - link "Box Office Mojo" [ref=e2787] [cursor=pointer]:
+            - /url: https://www.boxofficemojo.com
+            - text: Box Office Mojo
+          - link "License IMDb Data" [ref=e2789] [cursor=pointer]:
+            - /url: https://developer.imdb.com/
+            - text: License IMDb Data
+        - generic [ref=e2791]:
+          - link "Press Room" [ref=e2792] [cursor=pointer]:
+            - /url: /pressroom/?ref_=hm_ftr
+          - link "Advertising" [ref=e2793] [cursor=pointer]:
+            - /url: https://advertising.amazon.com/resources/ad-specs/imdb/
+            - text: Advertising
+          - link "Jobs" [ref=e2795] [cursor=pointer]:
+            - /url: https://www.amazon.jobs/en/teams/imdb
+            - text: Jobs
+          - link "Conditions of Use" [ref=e2797] [cursor=pointer]:
+            - /url: /conditions/?ref_=hm_ftr
+          - link "Privacy Policy" [ref=e2798] [cursor=pointer]:
+            - /url: /privacy/?ref_=hm_ftr
+          - generic [ref=e2799]:
+            - link "Your Ads Privacy Choices" [ref=e2800] [cursor=pointer]:
+              - /url: /privacy/redirect/?ref_=hm_ftr
+              - img [ref=e2801]
+            - link "Your Ads Privacy Choices" [ref=e2813] [cursor=pointer]:
+              - /url: /privacy/redirect/?ref_=hm_ftr
+      - img "IMDb, an Amazon company" [ref=e2815]
+      - paragraph [ref=e2851]: © 1990-2025 by IMDb.com, Inc.
+    - button "Back to top" [ref=e2852] [cursor=pointer]:
+      - generic [ref=e2854]: Back to top
+    - img
+    - status
+    - img
+  - alert [ref=e2855]
+```
